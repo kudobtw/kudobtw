@@ -4,7 +4,7 @@ I build Python backends, personal AI agents, and developer tools.
 
 ---
 
-## 🛠 tech stack
+## 🛠 Tech stack
 
 <p align="left">
   <img alt="Python" src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB"/>
